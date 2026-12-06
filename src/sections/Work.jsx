@@ -6,17 +6,17 @@ const Work = forwardRef((props, ref) => {
   const experiences = [
     
     {
-      title: "Incoming Software Engineer Intern, Bloomberg LP",
+      title: "Software Engineer Intern, Bloomberg LP",
       date: "Jun 2026 - Aug 2026",
-      desc: "Summer 2026!",
-      technologies: [":)"],
+      desc: "Technology Infrastructure - Disaster Resilience as a Service",
+      technologies: ["Python", "TypeScript", "SQL", "Docker"],
       direction: "left"
     },
 
     {
-      title: "Associate Software Developer, Spectator Publishing Company",
+      title: "Engineering Manager, Columbia Daily Spectator",
       date: "Sep 2025 - Present",
-      desc: "Worked on Spectator products CULPA and theShaft, delivering new features and bug fixes for over 5,000 combined users.",
+      desc: "Led a team of 4 developers, coordinating development and technical direction for Spectator products CULPA and theShaft.",
       technologies: ["Python", "React.js", "SQL"],
       direction: "right"
     },
