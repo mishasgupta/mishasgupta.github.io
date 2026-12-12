@@ -52,13 +52,13 @@ const Projects = forwardRef((props, ref) => {
       technologies: ["React.js", "Express.js", "Google Gemini API"]
     },
 
-    { 
-      name: "Personal Portfolio", 
-      desc: "My personal portfolio website! Built with React, Vite, and Tailwind CSS.", 
-      img: portfolio,
-      link: "",
-      technologies: ["JavaScript", "React.js", "Tailwind CSS"]
-    },
+    // { 
+    //   name: "Personal Portfolio", 
+    //   desc: "My personal portfolio website! Built with React, Vite, and Tailwind CSS.", 
+    //   img: portfolio,
+    //   link: "",
+    //   technologies: ["JavaScript", "React.js", "Tailwind CSS"]
+    // },
 ];
 
   return (

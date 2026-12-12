@@ -16,7 +16,7 @@ const Work = forwardRef((props, ref) => {
     {
       title: "Engineering Manager, Columbia Daily Spectator",
       date: "Sep 2025 - Present",
-      desc: "Led a team of 4 developers, coordinating development and technical direction for Spectator products CULPA and theShaft.",
+      desc: "CULPA and theShaft",
       technologies: ["Python", "React.js", "SQL"],
       direction: "right"
     },
@@ -24,7 +24,7 @@ const Work = forwardRef((props, ref) => {
     {
       title: "Software Engineer Intern, WorkforceIQ",
       date: "May 2025 - Aug 2025",
-      desc: "Developed the MVP of WorkforceIQ's nursing workforce analytics dashboard, a full stack platform that allows hospital executives to better manage nurse turnover.",
+      desc: "Healthcare Workforce Analytics - Full-Stack & Cloud Infrastructure",
       technologies: ["Python", "AWS", "Next.js"],
       direction: "left"
     },
