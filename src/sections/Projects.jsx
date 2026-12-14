@@ -21,7 +21,7 @@ const Projects = forwardRef((props, ref) => {
 
     { 
       name: "TCP Lite", 
-      desc: "A simplified TCP transport protocol over UDP that supports connection establishment, Go-Back-N sliding-window transmission, acknowledgments, and timeout-based retransmission.", 
+      desc: "A simplified TCP transport protocol over UDP, written in Python.", 
       img: tcp,
       link: "https://github.com/mishasgupta",
       technologies: ["Python", "Sockets API"]
@@ -29,7 +29,7 @@ const Projects = forwardRef((props, ref) => {
 
     { 
       name: "DNS Resolver", 
-      desc: "A simplified DNS resolver that manually parses binary DNS packets, handles network byte order, and communicates with DNS servers over UDP sockets.", 
+      desc: "A simplified DNS resolver over UDP, written in Python.", 
       img: dns,
       link: "https://github.com/mishasgupta",
       technologies: ["Python", "Sockets API"]
