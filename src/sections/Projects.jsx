@@ -1,13 +1,12 @@
 import { forwardRef } from 'react'
 import musiciansmentor from '../assets/images/musiciansmentor.png'
-import odyssey from '../assets/images/odyssey.jpg'
 import aichef from '../assets/images/aichef.jpg'
-import portfolio from '../assets/images/portfolio.png'
 import webserver from '../assets/images/webserver.png'
 import makefile from '../assets/images/makefile.png'
 import redis from '../assets/images/redis.png'
+import dns from '../assets/images/dns.png'
+import tcp from '../assets/images/tcp.png'
 import ProjectCard from '../components/ProjectCard'
-
 
 const Projects = forwardRef((props, ref) => {
 
@@ -19,6 +18,22 @@ const Projects = forwardRef((props, ref) => {
     //   link: "https://github.com/mishasgupta",
     //   technologies: ["C", "C++", "Sockets API"]
     // },
+
+    { 
+      name: "TCP Lite", 
+      desc: "A simplified TCP transport protocol over UDP that supports connection establishment, Go-Back-N sliding-window transmission, acknowledgments, and timeout-based retransmission.", 
+      img: tcp,
+      link: "https://github.com/mishasgupta",
+      technologies: ["Python", "Sockets API"]
+    },
+
+    { 
+      name: "DNS Resolver", 
+      desc: "A simplified DNS resolver that manually parses binary DNS packets, handles network byte order, and communicates with DNS servers over UDP sockets.", 
+      img: dns,
+      link: "https://github.com/mishasgupta",
+      technologies: ["Python", "Sockets API"]
+    },
     
     { 
       name: "mymake", 
@@ -51,14 +66,7 @@ const Projects = forwardRef((props, ref) => {
       link: "https://github.com/mishasgupta/ByteToBite",
       technologies: ["React.js", "Express.js", "Google Gemini API"]
     },
-
-    // { 
-    //   name: "Personal Portfolio", 
-    //   desc: "My personal portfolio website! Built with React, Vite, and Tailwind CSS.", 
-    //   img: portfolio,
-    //   link: "",
-    //   technologies: ["JavaScript", "React.js", "Tailwind CSS"]
-    // },
+    
 ];
 
   return (
